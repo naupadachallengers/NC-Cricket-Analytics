@@ -1,4 +1,4 @@
-# Boundary — Cricket Team Analytics
+# NC-Cricket-Analytics — Cricket Team Analytics
 
 A static, responsive cricket team dashboard built with HTML, CSS and JavaScript. It imports CricHeroes scorecards, calculates cumulative Naupada Challengers batting, bowling and fielding stats, and can write match data to Google Sheets through Apps Script.
 
